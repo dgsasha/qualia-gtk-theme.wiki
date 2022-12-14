@@ -1,4 +1,3 @@
-## Snap Apps
 If Snap is installed you can enable Snap support when configuring the theme.
 
 If you really want Snaps to access the GTK4/Libadwaita configuration, you will have to run this command for each Snap, replacing `SNAP-NAME` with the name of the Snap:
