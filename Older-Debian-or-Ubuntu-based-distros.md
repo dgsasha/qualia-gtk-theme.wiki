@@ -1,4 +1,4 @@
-### Installing dependencies on Debian versions at or below 'bullseye' or Ubuntu versions at or below 20.04
+### Installing dependencies on Debian versions at or below 'bullseye' or Ubuntu versions at or below '20.04'
 **Includes some Ubuntu based distros like elementaryOS 6**
 ```
 sudo apt install sassc git python3-pip gnome-shell-extensions
