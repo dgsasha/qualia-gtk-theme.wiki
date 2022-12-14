@@ -6,7 +6,7 @@ sudo apt install sassc git ninja-build meson gnome-shell-extensions
 ```
 
 ### Debian base <= 'bullseye' or Ubuntu base <= 20.04
-**Includes some Ubuntu based distros like elementaryOS 6**
+**Includes some Ubuntu based distros like elementaryOS 6 or Zorin OS**
 ```
 sudo apt install sassc git python3-pip gnome-shell-extensions
 ```
