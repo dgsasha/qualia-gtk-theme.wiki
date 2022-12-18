@@ -2,6 +2,8 @@ Support for some of these desktops is still a work in progress. Everything shoul
  
 See [contributing](https://github.com/dgsasha/qualia-gtk-theme/wiki/Contributing) if you want to help.
 
+<hr>
+
 <div align="center">
 
 ## Budgie
