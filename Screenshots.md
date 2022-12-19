@@ -21,12 +21,12 @@ See [contributing](https://github.com/dgsasha/qualia-gtk-theme/wiki/Contributing
 
 ## Firefox Settings Page
 Most pages in Firefox are styled, including the settings pages, Firefox View, and the browser start page.
-![firefox_extensions_dark](https://user-images.githubusercontent.com/86973360/208330130-e7a03fa3-c068-4d3f-a062-e92591dad1d4.png)
-![firefox_extensions_light](https://user-images.githubusercontent.com/86973360/208330131-89435d0b-c626-4126-a336-2b5649ef8cb2.png)
+![firefox_dark](https://user-images.githubusercontent.com/86973360/208530654-cc5059a0-7acc-4230-93d7-7d13e5f462b5.png)
+![firefox_light](https://user-images.githubusercontent.com/86973360/208530652-b6f98962-ed63-4657-93d3-29e2b1a57f16.png)
 
 ## Firefox Private Window
-![firefox_private_light](https://user-images.githubusercontent.com/86973360/208330488-5f7dc152-aa07-4b16-9f22-64835e915f6a.png)
 ![firefox_private_dark](https://user-images.githubusercontent.com/86973360/208330489-731af0c2-bd03-49a1-80f9-d954e3928659.png)
+![firefox_private_light](https://user-images.githubusercontent.com/86973360/208330488-5f7dc152-aa07-4b16-9f22-64835e915f6a.png)
 
 ## Budgie
 
