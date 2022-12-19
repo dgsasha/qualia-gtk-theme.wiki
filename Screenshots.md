@@ -6,6 +6,28 @@ See [contributing](https://github.com/dgsasha/qualia-gtk-theme/wiki/Contributing
 
 <div align="center">
 
+## GTK3
+
+![gtk3_widget_factory_dark](https://user-images.githubusercontent.com/86973360/208330088-43b90701-488e-4667-85fe-5210f5b01a05.png)
+![gtk3_widget_factory_light](https://user-images.githubusercontent.com/86973360/208330090-f7257a62-67e1-4869-a191-f4b0b6089057.png)
+
+## GTK4
+
+![gtk4_widget_factory](https://user-images.githubusercontent.com/86973360/208330092-3e9ec494-69dd-4c44-bd97-4a7f304d9d1b.png)
+![gtk4_widget_factory_light](https://user-images.githubusercontent.com/86973360/208330093-450fc989-2b0f-4c26-9722-3dbefc6100b0.png)
+
+## GDM Theme
+![gdm_theme](https://user-images.githubusercontent.com/86973360/208330630-12e93015-0d98-455c-ab83-5cb0ed421a17.png)
+
+# Firefox Settings Page
+Most pages in Firefox are styled, including the settings pages, Firefox View, and the browser start page.
+![firefox_extensions_dark](https://user-images.githubusercontent.com/86973360/208330130-e7a03fa3-c068-4d3f-a062-e92591dad1d4.png)
+![firefox_extensions_light](https://user-images.githubusercontent.com/86973360/208330131-89435d0b-c626-4126-a336-2b5649ef8cb2.png)
+
+# Firefox Private Window
+![firefox_private_light](https://user-images.githubusercontent.com/86973360/208330488-5f7dc152-aa07-4b16-9f22-64835e915f6a.png)
+![firefox_private_dark](https://user-images.githubusercontent.com/86973360/208330489-731af0c2-bd03-49a1-80f9-d954e3928659.png)
+
 ## Budgie
 
 ![budgie-dark](https://user-images.githubusercontent.com/86973360/208281007-604c226c-62fd-4045-887e-1a17b0aac3ae.png)
@@ -30,5 +52,10 @@ See [contributing](https://github.com/dgsasha/qualia-gtk-theme/wiki/Contributing
 
 ![xfce-dark](https://user-images.githubusercontent.com/86973360/208281016-b5a25556-2d12-4334-8c7b-f70d1ff4255b.png)
 ![xfce-light](https://user-images.githubusercontent.com/86973360/208281017-288885a4-6b6a-4699-943b-c8f14f59f554.png)
+
+## LightDM GTK Greeter
+
+![lightdm_gtk_greeter_dark](https://user-images.githubusercontent.com/86973360/208330609-625d4ddb-5eb5-42bc-9945-0629e1cf76aa.png)
+![lightdm_gtk_greeter_light](https://user-images.githubusercontent.com/86973360/208330611-d64dc44d-0430-4e19-b791-35a043a4e9a9.png)
 
 </div>
