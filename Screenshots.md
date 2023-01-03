@@ -8,8 +8,8 @@ See [contributing](https://github.com/dgsasha/qualia-gtk-theme/wiki/Contributing
 
 ## GTK3
 
-![gtk3-dark](https://user-images.githubusercontent.com/86973360/209579198-27e3f36a-4878-4bc2-b31a-8872456c0399.png)
-![gtk3-light](https://user-images.githubusercontent.com/86973360/209579199-f52c4ad9-e273-4bd6-bad4-24715c5207f7.png)
+![gtk3_widget_factory](https://user-images.githubusercontent.com/86973360/210286336-f64b8e58-994f-4aef-a793-4f04bad7252b.png)
+![gtk3_widget_factory_dark](https://user-images.githubusercontent.com/86973360/210286337-9a293386-87dd-4d99-b196-acc4ca7f2fe8.png)
 
 ## GTK4
 
@@ -38,13 +38,13 @@ Most pages in Firefox are styled, including the settings pages, Firefox View, an
 
 ## Cinnamon
 
-![cinnamon-dark](https://user-images.githubusercontent.com/86973360/209579258-7421580e-afef-4c23-951c-3d1da7d1fe44.png)
-![cinnamon-light](https://user-images.githubusercontent.com/86973360/209579259-372b86de-38f1-46fc-a1eb-5b30255949d7.png)
+![cinnamon-dark](https://user-images.githubusercontent.com/86973360/210286382-da849660-2016-40a3-a5b0-431715edd221.png)
+![cinnamon-light](https://user-images.githubusercontent.com/86973360/210286383-bfe79d6b-b74e-4d13-ae32-d625fdf7c516.png)
 
 ## Mate
 
-![mate-dark](https://user-images.githubusercontent.com/86973360/209579236-853be54f-471c-4380-9fd9-4536297e25f9.png)
-![mate-light](https://user-images.githubusercontent.com/86973360/209579239-0340aacc-b069-4f5d-b49e-87f304d23bae.png)
+![mate-dark](https://user-images.githubusercontent.com/86973360/210286373-5f8d3be5-a6eb-48e3-a8dd-63e6fa314224.png)
+![mate-light](https://user-images.githubusercontent.com/86973360/210286375-2d2907bd-c47a-4231-ae1e-2a03e2562239.png)
 
 ## Unity
 
@@ -53,8 +53,8 @@ Most pages in Firefox are styled, including the settings pages, Firefox View, an
 
 ## Xfce
 
-![xfce-dark](https://user-images.githubusercontent.com/86973360/209579282-901d06af-e72e-40ec-a3d3-65c3e2033dfc.png)
-![xfce-light](https://user-images.githubusercontent.com/86973360/209579284-faf5431e-9f9d-4f2e-b664-aee7f62d203e.png)
+![xfce-light](https://user-images.githubusercontent.com/86973360/210286397-c05d413c-94a1-4383-bb93-562a9d9ef1b3.png)
+![xfce-dark](https://user-images.githubusercontent.com/86973360/210286398-00ff3d37-378e-45ed-9546-f9632b8d885f.png)
 
 ## LightDM GTK Greeter
 
