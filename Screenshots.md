@@ -16,6 +16,12 @@ See [contributing](https://github.com/dgsasha/qualia-gtk-theme/wiki/Contributing
 ![GTK4 Widget Factory Dark](images/gtk4-dark.png)
 ![GTK4 Widget Factory Light](images/gtk4-light.png)
 
+
+## VS Code
+
+![VS Code Dark Theme](images/vscode-dark.png)
+![VS Code Light Theme](images/vscode-light.png)
+
 ## GDM Theme
 
 ![GDM Theme](images/gdm.png)
